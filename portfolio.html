@@ -1,0 +1,1371 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Toto Prayogo - Project Portfolio</title>
+<meta name="description" content="Software Engineering Project Portfolio of Toto Prayogo - Senior Backend & Fullstack Developer. Showcasing 19+ projects in PHP, CodeIgniter, Laravel, Slim, and Vue.js." />
+<meta name="robots" content="index, follow" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --font-scale:1;
+  --primary:#2563eb;
+  --primary-dark:#1d4ed8;
+  --primary-light:#eff6ff;
+  --text-main:#0f172a;
+  --text-muted:#475569;
+  --text-light:#64748b;
+  --border:#e2e8f0;
+  --bg-page:#f8fafc;
+}
+body{
+  font-family:"Inter",system-ui,-apple-system,BlinkMacSystemFont,sans-serif;
+  font-size:10pt;
+  line-height:1.55;
+  color:var(--text-main);
+  background:var(--bg-page);
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{
+  max-width:960px;
+  margin:28px auto 48px;
+  padding:0 16px;
+}
+
+/* Controls Header Bar */
+.controls{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  margin-bottom:16px;
+  flex-wrap:wrap;
+}
+.controls-left,.controls-right{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  flex-wrap:wrap;
+}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:8px 14px;
+  border-radius:7px;
+  font-size:9.5pt;
+  font-weight:600;
+  font-family:inherit;
+  cursor:pointer;
+  border:none;
+  text-decoration:none;
+  transition:all .15s ease-in-out;
+}
+.btn svg{width:15px;height:15px;stroke-width:2}
+.btn-back{
+  background:#fff;
+  color:var(--text-muted);
+  border:1px solid var(--border);
+  box-shadow:0 1px 2px rgba(0,0,0,.04);
+}
+.btn-back:hover{
+  background:#f1f5f9;
+  color:var(--primary);
+  border-color:#cbd5e1;
+}
+.btn-cv{
+  background:#fff;
+  color:var(--primary);
+  border:1.5px solid var(--primary);
+  box-shadow:0 1px 2px rgba(0,0,0,.04);
+}
+.btn-cv:hover{
+  background:var(--primary-light);
+}
+.font-controls{
+  display:inline-flex;
+  align-items:center;
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:7px;
+  overflow:hidden;
+  box-shadow:0 1px 2px rgba(0,0,0,.04);
+}
+.btn-tool{
+  background:transparent;
+  border:none;
+  padding:7px 11px;
+  font-size:9pt;
+  font-weight:700;
+  font-family:inherit;
+  color:var(--text-muted);
+  cursor:pointer;
+  transition:all .15s;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+}
+.btn-tool:hover{
+  background:#f1f5f9;
+  color:var(--primary);
+}
+.btn-font-reset{
+  padding:7px 9px;
+  font-size:8pt;
+  font-weight:600;
+  color:var(--text-light);
+  border-left:1px solid #f1f5f9;
+  border-right:1px solid #f1f5f9;
+  min-width:44px;
+}
+.btn-font-reset:hover{color:var(--primary)}
+.btn-lang{
+  background:#fff;
+  color:var(--primary);
+  border:1.5px solid var(--primary);
+  min-width:44px;
+  justify-content:center;
+  padding:7px 12px;
+}
+.btn-lang:hover{background:var(--primary-light)}
+.btn-primary{
+  background:var(--primary);
+  color:#fff;
+  box-shadow:0 1px 3px rgba(37,99,235,.25);
+}
+.btn-primary:hover{background:var(--primary-dark)}
+.btn-social{color:#fff;border:none}
+.btn-linkedin{background:#0a66c2}
+.btn-linkedin:hover{background:#084e96}
+.btn-wa{background:#16a34a}
+.btn-wa:hover{background:#15803d}
+
+/* Main Page Sheet */
+.page{
+  --fs-h1:calc(24pt * var(--font-scale));
+  --fs-title:calc(11pt * var(--font-scale));
+  --fs-sec:calc(10.5pt * var(--font-scale));
+  --fs-body:calc(9.5pt * var(--font-scale));
+  --fs-sub:calc(9pt * var(--font-scale));
+  --fs-sm:calc(8.5pt * var(--font-scale));
+  --fs-xs:calc(7.5pt * var(--font-scale));
+  background:#fff;
+  padding:44px 50px;
+  border-radius:10px;
+  box-shadow:0 4px 20px -2px rgba(0,0,0,.06), 0 2px 6px -1px rgba(0,0,0,.04);
+}
+
+/* Header Section */
+.hdr{
+  border-bottom:2px solid var(--primary);
+  padding-bottom:16px;
+  margin-bottom:20px;
+}
+.hdr h1{
+  font-size:var(--fs-h1);
+  font-weight:800;
+  letter-spacing:-0.5px;
+  color:var(--text-main);
+  line-height:1.15;
+}
+.hdr .title-badge{
+  font-size:var(--fs-title);
+  font-weight:600;
+  color:var(--primary);
+  margin-top:4px;
+}
+.hdr .meta{
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px 18px;
+  margin-top:12px;
+  font-size:var(--fs-sub);
+  color:var(--text-light);
+}
+.hdr .meta-item{
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+}
+.hdr .meta-item svg{width:13px;height:13px;color:var(--primary)}
+.hdr .meta a{
+  color:var(--text-muted);
+  text-decoration:none;
+  transition:color .12s;
+}
+.hdr .meta a:hover{
+  color:var(--primary);
+  text-decoration:underline;
+}
+
+/* Overview / Stats */
+.overview{
+  margin-bottom:24px;
+}
+.overview-text{
+  font-size:var(--fs-body);
+  color:var(--text-muted);
+  line-height:1.68;
+  margin-bottom:14px;
+}
+.stats-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:10px;
+  margin-bottom:8px;
+}
+.stat-box{
+  background:#f8fafc;
+  border:1px solid var(--border);
+  border-radius:7px;
+  padding:10px 12px;
+  text-align:center;
+}
+.stat-val{
+  font-size:calc(15pt * var(--font-scale));
+  font-weight:800;
+  color:var(--primary);
+  line-height:1.2;
+}
+.stat-lbl{
+  font-size:var(--fs-xs);
+  color:var(--text-light);
+  font-weight:600;
+  text-transform:uppercase;
+  letter-spacing:.4px;
+  margin-top:2px;
+}
+
+/* Category Filter Tabs (Screen Only) */
+.filter-tabs{
+  display:flex;
+  gap:6px;
+  margin-bottom:18px;
+  flex-wrap:wrap;
+}
+.filter-btn{
+  background:#f1f5f9;
+  color:var(--text-muted);
+  border:1px solid var(--border);
+  padding:6px 12px;
+  border-radius:6px;
+  font-size:var(--fs-xs);
+  font-weight:600;
+  cursor:pointer;
+  font-family:inherit;
+  transition:all .15s;
+}
+.filter-btn:hover{
+  background:#e2e8f0;
+  color:var(--text-main);
+}
+.filter-btn.active{
+  background:var(--primary);
+  color:#fff;
+  border-color:var(--primary);
+}
+
+/* Projects Section */
+.sec-title{
+  font-size:var(--fs-sec);
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:.9px;
+  color:var(--primary);
+  border-bottom:1.5px solid #edf2f7;
+  padding-bottom:5px;
+  margin-bottom:14px;
+  display:flex;
+  align-items:center;
+  gap:6px;
+}
+.sec-title svg{width:15px;height:15px}
+
+.projects-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px;
+}
+.pj-card{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:7px;
+  padding:14px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  transition:all .15s ease-in-out;
+}
+.pj-card:hover{
+  border-color:#93c5fd;
+  box-shadow:0 3px 12px -2px rgba(37,99,235,.08);
+}
+.pj-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:8px;
+  margin-bottom:4px;
+}
+.pj-title{
+  font-size:var(--fs-body);
+  font-weight:700;
+  color:var(--text-main);
+  line-height:1.3;
+}
+.pj-meta-right{
+  display:flex;
+  align-items:center;
+  gap:4px;
+  flex-shrink:0;
+}
+.pj-year{
+  font-size:var(--fs-xs);
+  font-weight:600;
+  color:var(--text-light);
+  background:#f1f5f9;
+  padding:1px 6px;
+  border-radius:4px;
+  white-space:nowrap;
+}
+.pj-cat-badge{
+  font-size:calc(6.8pt * var(--font-scale));
+  font-weight:600;
+  color:#1e40af;
+  background:#eff6ff;
+  border:1px solid #bfdbfe;
+  padding:1px 5px;
+  border-radius:4px;
+  text-transform:uppercase;
+  white-space:nowrap;
+}
+.pj-desc{
+  font-size:var(--fs-sm);
+  color:var(--text-muted);
+  line-height:1.45;
+  margin:4px 0 8px;
+}
+.pj-features{
+  list-style:none;
+  padding-left:0;
+  margin:4px 0 10px;
+}
+.pj-features li{
+  font-size:var(--fs-xs);
+  color:var(--text-muted);
+  position:relative;
+  padding-left:12px;
+  margin-bottom:2px;
+  line-height:1.35;
+}
+.pj-features li::before{
+  content:"•";
+  position:absolute;
+  left:1px;
+  top:-1px;
+  font-size:calc(9.5pt * var(--font-scale));
+  color:var(--primary);
+  line-height:1.2;
+}
+.pj-tech{
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px;
+  margin-top:auto;
+  padding-top:6px;
+  border-top:1px dashed #f1f5f9;
+}
+.pj-tech span{
+  background:#f8fafc;
+  border:1px solid #e2e8f0;
+  color:var(--text-muted);
+  font-size:var(--fs-xs);
+  padding:1px 6px;
+  border-radius:4px;
+  font-weight:500;
+}
+.pj-footer{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:8px;
+  padding-top:4px;
+  font-size:var(--fs-xs);
+}
+.pj-link a{
+  color:var(--primary);
+  text-decoration:none;
+  font-weight:600;
+  display:inline-flex;
+  align-items:center;
+  gap:3px;
+}
+.pj-link a:hover{text-decoration:underline}
+.pj-badge-int{
+  color:var(--text-light);
+  font-style:italic;
+}
+
+/* Print Styles */
+@media print{
+  @page{
+    size:A4 portrait;
+    margin:8mm 12mm;
+  }
+  *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+  body{
+    background:#fff;
+    color:#0f172a;
+    font-size:calc(8.5pt * var(--font-scale));
+    line-height:1.4;
+  }
+  .wrap{
+    margin:0;
+    padding:0;
+    max-width:100%;
+  }
+  .page{
+    --fs-h1:calc(16pt * var(--font-scale));
+    --fs-title:calc(9.5pt * var(--font-scale));
+    --fs-sec:calc(9pt * var(--font-scale));
+    --fs-body:calc(8.2pt * var(--font-scale));
+    --fs-sub:calc(7.8pt * var(--font-scale));
+    --fs-sm:calc(7.2pt * var(--font-scale));
+    --fs-xs:calc(6.5pt * var(--font-scale));
+    box-shadow:none;
+    border-radius:0;
+    padding:0;
+  }
+  .controls,.filter-tabs{display:none!important}
+  .hdr{
+    margin-bottom:8px;
+    padding-bottom:6px;
+    border-bottom:2px solid #2563eb;
+  }
+  .hdr h1{font-size:var(--fs-h1);line-height:1.15}
+  .hdr .title-badge{font-size:var(--fs-title)}
+  .hdr .meta{
+    margin-top:5px;
+    font-size:var(--fs-sub);
+    gap:3px 14px;
+  }
+  .overview{margin-bottom:12px}
+  .overview-text{
+    font-size:var(--fs-body);
+    line-height:1.38;
+    margin-bottom:8px;
+  }
+  .stats-grid{gap:6px;margin-bottom:6px}
+  .stat-box{padding:5px 8px}
+  .stat-val{font-size:calc(12pt * var(--font-scale))}
+  .stat-lbl{font-size:calc(6pt * var(--font-scale))}
+  
+  .sec-title{
+    font-size:var(--fs-sec);
+    margin-bottom:8px;
+    padding-bottom:2px;
+    break-after:avoid;
+    page-break-after:avoid;
+  }
+  .projects-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:8px;
+  }
+  .pj-card{
+    padding:7px 9px;
+    break-inside:avoid;
+    page-break-inside:avoid;
+    margin-bottom:2px;
+  }
+  .pj-title{font-size:var(--fs-body)}
+  .pj-year{font-size:var(--fs-xs);padding:0 4px}
+  .pj-cat-badge{font-size:calc(6pt * var(--font-scale));padding:0 3px}
+  .pj-desc{font-size:var(--fs-sm);margin:2px 0 4px;line-height:1.32}
+  .pj-features{margin:2px 0 5px}
+  .pj-features li{
+    font-size:var(--fs-xs);
+    line-height:1.25;
+    margin-bottom:1px;
+    padding-left:9px;
+  }
+  .pj-features li::before{font-size:calc(8pt * var(--font-scale))}
+  .pj-tech{gap:2px;padding-top:3px}
+  .pj-tech span{font-size:calc(6pt * var(--font-scale));padding:0 4px}
+  .pj-footer{margin-top:4px;padding-top:2px;font-size:var(--fs-xs)}
+  .pj-link a{font-size:var(--fs-xs)}
+  .pj-badge-int{font-size:var(--fs-xs)}
+}
+
+/* Mobile Responsive (Screen Only) */
+@media screen and (max-width:768px){
+  .wrap{margin:12px auto 24px;padding:0 10px}
+  .page{padding:24px 18px}
+  .hdr h1{font-size:calc(20pt * var(--font-scale))}
+  .hdr .meta{flex-direction:column;gap:5px}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .projects-grid{grid-template-columns:1fr}
+  .controls{flex-direction:column;align-items:stretch}
+  .controls-left,.controls-right{justify-content:center}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <!-- Interactive Top Action Controls -->
+  <div class="controls">
+    <div class="controls-left">
+      <a href="/" class="btn btn-back">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
+        <span data-i18n="back-site">Kembali ke Website</span>
+      </a>
+      <a href="/cv.html" class="btn btn-cv">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+        <span data-i18n="view-cv">Lihat CV / Resume</span>
+      </a>
+    </div>
+    <div class="controls-right">
+      <div class="font-controls" title="Ukuran Font / Font Size">
+        <button class="btn-tool" onclick="adjustFontSize(-0.05)" title="Perkecil Font (A-)">A-</button>
+        <button class="btn-tool btn-font-reset" onclick="resetFontSize()" title="Reset Ukuran Font (100%)">
+          <span id="font-size-val">100%</span>
+        </button>
+        <button class="btn-tool" onclick="adjustFontSize(0.05)" title="Perbesar Font (A+)">A+</button>
+      </div>
+      <button class="btn btn-lang" id="lang-btn" onclick="toggleLang()" title="Switch Language">EN</button>
+      <button class="btn btn-primary" onclick="window.print()">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+        <span data-i18n="dl-pdf">Download PDF</span>
+      </button>
+      <a href="https://linkedin.com/in/totoprayogo" target="_blank" rel="noopener" class="btn btn-social btn-linkedin">
+        <svg fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2"/></svg>
+        <span>LinkedIn</span>
+      </a>
+      <a href="https://wa.me/6285158448900" target="_blank" rel="noopener" class="btn btn-social btn-wa">
+        <svg fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.23 8.23 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.44 0-2.85-.38-4.08-1.1l-.29-.17-3.03.8 0.81-2.96-.19-.3a8.22 8.22 0 0 1-1.26-4.51c0-4.54 3.7-8.24 8.24-8.24m4.52 11.66c-.25.7-.72 1.28-1.39 1.63-.52.27-1.18.42-1.83.42-1.89 0-3.78-.99-5.17-2.38-1.39-1.39-2.38-3.28-2.38-5.17 0-.65.15-1.31.42-1.83.35-.67.93-1.14 1.63-1.39.23-.08.47-.13.72-.13.19 0 .37.03.55.1.42.17.65.65.81 1.05.18.46.38.97.43 1.07.06.12.09.25.07.38-.03.14-.11.27-.22.38l-.44.47c-.12.13-.25.26-.13.47.37.66.88 1.26 1.48 1.76.62.52 1.34.89 2.12 1.09.21.05.34-.04.44-.16l.48-.56c.13-.15.31-.22.5-.2.11.01.23.05.34.1.46.21 1.03.49 1.47.7.4.2.62.53.53.96z"/></svg>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Printable Portfolio Sheet -->
+  <main class="page">
+    <!-- Header -->
+    <header class="hdr">
+      <h1>Toto Prayogo</h1>
+      <div class="title-badge" data-i18n="doc-title">Project Portfolio & Software Engineering Showcase</div>
+      <div class="meta">
+        <span class="meta-item">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          <a href="mailto:totoprayogo1916@gmail.com">totoprayogo1916@gmail.com</a>
+        </span>
+        <span class="meta-item">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          <a href="tel:+6285158448900">+62 851-5844-8900</a>
+        </span>
+        <span class="meta-item">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          <span>D.I. Yogyakarta, Indonesia</span>
+        </span>
+        <span class="meta-item">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9"/></svg>
+          <a href="https://ttpryg.my.id" target="_blank" rel="noopener">ttpryg.my.id</a>
+        </span>
+        <span class="meta-item">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+          <a href="https://github.com/totoprayogo1916" target="_blank" rel="noopener">github.com/totoprayogo1916</a>
+        </span>
+        <span class="meta-item">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          <a href="https://linkedin.com/in/totoprayogo" target="_blank" rel="noopener">linkedin.com/in/totoprayogo</a>
+        </span>
+      </div>
+    </header>
+
+    <!-- Overview & Stats -->
+    <section class="overview">
+      <p class="overview-text" data-i18n="overview-txt">
+        Koleksi portofolio rekayasa perangkat lunak terpilih oleh Toto Prayogo. Berisi 19 proyek komprehensif dari periode 2014 hingga 2026, mencakup pengembangan sistem backend berkinerja tinggi, API gateway & middleware perbankan, aplikasi fintech & e-commerce, serta kontribusi aktif framework open-source.
+      </p>
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-val">19+</div>
+          <div class="stat-lbl" data-i18n="stat-pjs">Proyek Terverifikasi</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">10+</div>
+          <div class="stat-lbl" data-i18n="stat-yrs">Tahun Pengalaman</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">4+</div>
+          <div class="stat-lbl" data-i18n="stat-fw">Framework Utama</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">100%</div>
+          <div class="stat-lbl" data-i18n="stat-prod">Production Ready</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Filter Tabs (Web Screen Only) -->
+    <div class="filter-tabs">
+      <button class="filter-btn active" onclick="filterProjects('all', this)" data-i18n="filter-all">Semua Proyek (19)</button>
+      <button class="filter-btn" onclick="filterProjects('web development', this)" data-i18n="filter-dev">Backend & Web API</button>
+      <button class="filter-btn" onclick="filterProjects('web application', this)" data-i18n="filter-app">Aplikasi Web</button>
+      <button class="filter-btn" onclick="filterProjects('open source', this)" data-i18n="filter-oss">Open Source</button>
+    </div>
+
+    <!-- Projects Grid -->
+    <section>
+      <h2 class="sec-title">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+        <span data-i18n="sec-catalog">Katalog Proyek Rekayasa Perangkat Lunak</span>
+      </h2>
+
+      <div class="projects-grid" id="projects-container">
+        <!-- 1. Bank Code Middleware -->
+        <article class="pj-card" data-category="web development">
+          <div>
+            <div class="pj-header">
+              <h3 class="pj-title">Bank Code Middleware</h3>
+              <div class="pj-meta-right">
+                <span class="pj-cat-badge">Backend / API</span>
+                <span class="pj-year">2026</span>
+              </div>
+            </div>
+            <p class="pj-desc" data-i18n="p-bank-desc">Layanan middleware pemetaan & normalisasi format kode bank internal ke format payment gateway mitra (OneBrick & OY!).</p>
+            <ul class="pj-features">
+              <li data-i18n="p-bank-f1">Normalisasi dan pemetaan format kode bank multi-vendor</li>
+              <li data-i18n="p-bank-f2">Konversi format kode bank payment gateway OneBrick & OY!</li>
+              <li data-i18n="p-bank-f3">Endpoint validasi dan pencarian instan berkecepatan tinggi</li>
+            </ul>
+          </div>
+          <div class="pj-tech">
+            <span>PHP</span><span>Slim Framework</span><span>MySQL</span><span>RESTful API</span><span>JWT</span>
+          </div>
+          <div class="pj-footer">
+            <span class="pj-badge-int" data-i18n="lbl-internal">Proyek Internal Enterprise</span>
+            <div class="pj-link"><a href="https://bank-admin.esoftdream.net" target="_blank" rel="noopener">bank-admin.esoftdream.net &rarr;</a></div>
+          </div>
+        </article>
+
+        <!-- 2. Affiliate Platform Core -->
+        <article class="pj-card" data-category="web development">
+          <div>
+            <div class="pj-header">
+              <h3 class="pj-title">Affiliate Platform Core</h3>
+              <div class="pj-meta-right">
+                <span class="pj-cat-badge">Backend / Fintech</span>
+                <span class="pj-year">2026</span>
+              </div>
+            </div>
+            <p class="pj-desc" data-i18n="p-aff-desc">Mesin inti komisi afiliasi terpusat dengan kalkulasi berjenjang (multi-tier), tracking referral, dan pelaporan payout otomatis.</p>
+            <ul class="pj-features">
+              <li data-i18n="p-aff-f1">Mesin kalkulasi komisi otomatis berbasis multi-tier rules</li>
+              <li data-i18n="p-aff-f2">Generasi dan pelacakan link referral terenkripsi</li>
+              <li data-i18n="p-aff-f3">Sistem payout massal dan pencatatan audit transaksi</li>
+            </ul>
+          </div>
+          <div class="pj-tech">
+            <span>PHP</span><span>CodeIgniter 4</span><span>MySQL</span><span>RESTful API</span><span>JWT</span>
+          </div>
+          <div class="pj-footer">
+            <span class="pj-badge-int" data-i18n="lbl-internal">Proyek Internal Enterprise</span>
+          </div>
+        </article>
+
+        <!-- 3. Slim PHP Starter -->
+        <article class="pj-card" data-category="open source">
+          <div>
+            <div class="pj-header">
+              <h3 class="pj-title">Slim PHP Starter</h3>
+              <div class="pj-meta-right">
+                <span class="pj-cat-badge">Open Source</span>
+                <span class="pj-year">2026</span>
+              </div>
+            </div>
+            <p class="pj-desc" data-i18n="p-slim-desc">Template starter open-source untuk membangun arsitektur REST API & microservices berkecepatan tinggi menggunakan Slim PHP.</p>
+            <ul class="pj-features">
+              <li data-i18n="p-slim-f1">Struktur arsitektur microservices ringan dan terstandarisasi</li>
+              <li data-i18n="p-slim-f2">Routing, middleware autentikasi, dan dependency container</li>
+              <li data-i18n="p-slim-f3">Integrasi migrasi database dan templating engine</li>
+            </ul>
+          </div>
+          <div class="pj-tech">
+            <span>PHP</span><span>Slim Framework</span><span>Composer</span><span>REST API</span>
+          </div>
+          <div class="pj-footer">
+            <span class="pj-badge-int">Open Source Repository</span>
+            <div class="pj-link"><a href="https://github.com/ttpryg/slim-api-starter/" target="_blank" rel="noopener">github.com/ttpryg/slim-api-starter &rarr;</a></div>
+          </div>
+        </article>
+
+        <!-- 4. Todo SL -->
+        <article class="pj-card" data-category="web application">
+          <div>
+            <div class="pj-header">
+              <h3 class="pj-title">Todo SL</h3>
+              <div class="pj-meta-right">
+                <span class="pj-cat-badge">Web App</span>
+                <span class="pj-year">2026</span>
+              </div>
+            </div>
+            <p class="pj-desc" data-i18n="p-todo-desc">Sistem manajemen tugas serverless berbasis konsep markdown, ringan, cepat, dan efisien tanpa dependensi backend.</p>
+            <ul class="pj-features">
+              <li data-i18n="p-todo-f1">Arsitektur serverless client-side berkinerja instan</li>
+              <li data-i18n="p-todo-f2">Manajemen tugas terstruktur dengan sintaks markdown</li>
+              <li data-i18n="p-todo-f3">Antarmuka minimalis, responsif, dan ramah pengguna</li>
+            </ul>
+          </div>
+          <div class="pj-tech">
+            <span>HTML5</span><span>JavaScript</span><span>Markdown</span><span>Serverless</span>
+          </div>
+          <div class="pj-footer">
+            <span class="pj-badge-int">Live Web App</span>
+            <div class="pj-link"><a href="https://ttpryg.github.io/todo/" target="_blank" rel="noopener">ttpryg.github.io/todo &rarr;</a></div>
+          </div>
+        </article>
+
+        <!-- 5. Backend API for Cashbaik -->
+        <article class="pj-card" data-category="web development">
+          <div>
+            <div class="pj-header">
+              <h3 class="pj-title">Backend API Cashbaik</h3>
+              <div class="pj-meta-right">
+                <span class="pj-cat-badge">Backend / Fintech</span>
+                <span class="pj-year">2025</span>
+              </div>
+            </div>
+            <p class="pj-desc" data-i18n="p-cash-desc">Layanan API backend untuk platform reward & cashback, menangani otentikasi user, pemrosesan transaksi real-time, dan manajemen saldo.</p>
+            <ul class="pj-features">
+              <li data-i18n="p-cash-f1">Autentikasi & otorisasi aman berbasis JWT (JSON Web Token)</li>
+              <li data-i18n="p-cash-f2">Pemrosesan transaksi saldo & pencatatan mutasi dompet digital</li>
+              <li data-i18n="p-cash-f3">Standarisasi REST API, error handling komprehensif, dan logging</li>
+            </ul>
+          </div>
+          <div class="pj-tech">
+            <span>PHP</span><span>CodeIgniter 4</span><span>MySQL</span><span>REST API</span><span>JWT</span>
+          </div>
+          <div class="pj-footer">
+            <span class="pj-badge-int">Commercial Platform</span>
+            <div class="pj-link"><a href="https://cashbaik.com" target="_blank" rel="noopener">cashbaik.com &rarr;</a></div>
+          </div>
+        </article>
+
+        <!-- 6. MLM Web App -->
+        <article class="pj-card" data-category="web application">
+          <div>
+            <div class="pj-header">
+              <h3 class="pj-title">MLM Web App</h3>
+              <div class="pj-meta-right">
+                <span class="pj-cat-badge">Enterprise Web</span>
+                <span class="pj-year">2024</span>
+              </div>
+            </div>
+            <p class="pj-desc" data-i18n="p-mlm-desc">Aplikasi web multi-level marketing untuk manajemen jaringan downline, kalkulasi bonus otomatis, dan pelaporan penjualan.</p>
+            <ul class="pj-features">
+              <li data-i18n="p-mlm-f1">Visualisasi struktur pohon genealogi jaringan downline</li>
+              <li data-i18n="p-mlm-f2">Mesin kalkulasi bonus pasangan, sponsor, dan reward</li>
+              <li data-i18n="p-mlm-f3">Dashboard komprehensif untuk member dan tim administrator</li>
+            </ul>
+          </div>
+          <div class="pj-tech">
+            <span>PHP</span><span>CodeIgniter 4</span><span>Bootstrap 4</span><span>jQuery</span><span>MySQL</span>
+          </div>
+          <div class="pj-footer">
+            <span class="pj-badge-int" data-i18n="lbl-internal">Proyek Internal Enterprise</span>
+          </div>
+        </article>
+
+        <!-- 7. Prakerja App -->
+        <article class="pj-card" data-category="web application">
+          <div>
+            <div class="pj-header">
+              <h3 class="pj-title">Prakerja App</h3>
+              <div class="pj-meta-right">
+                <span class="pj-cat-badge">Web App</span>
+                <span class="pj-year">2023</span>
+              </div>
+            </div>
+            <p class="pj-desc" data-i18n="p-prak-desc">Aplikasi penunjang program Prakerja untuk pemantauan progres pelatihan, ujian evaluasi, dan penerbitan sertifikat digital.</p>
+            <ul class="pj-features">
+              <li data-i18n="p-prak-f1">Tracking progres modul pelatihan dan kehadiran peserta</li>
+              <li data-i18n="p-prak-f2">Generasi sertifikat kelulusan digital otomatis</li>
+              <li data-i18n="p-prak-f3">Dashboard analitik kemajuan belajar peserta</li>
+            </ul>
+          </div>
+          <div class="pj-tech">
+            <span>PHP</span><span>CodeIgniter 4</span><span>jQuery</span><span>Bootstrap</span><span>MySQL</span>
+          </div>
+          <div class="pj-footer">
+            <span class="pj-badge-int" data-i18n="lbl-internal">Proyek Internal Enterprise</span>
+          </div>
+        </article>
+
+        <!-- 8. Lawyer Referral System -->
+        <article class="pj-card" data-category="web application">
+          <div>
+            <div class="pj-header">
+              <h3 class="pj-title">Lawyer Referral System</h3>
+              <div class="pj-meta-right">
+                <span class="pj-cat-badge">Web App</span>
+                <span class="pj-year">2023</span>
+              </div>
+            </div>
+            <p class="pj-desc" data-i18n="p-law-desc">Sistem rujukan advokat untuk menghubungkan klien dengan perwakilan hukum berdasarkan spesialisasi perkara dan domisili.</p>
+            <ul class="pj-features">
+              <li data-i18n="p-law-f1">Direktori pencarian advokat berdasarkan spesialisasi & wilayah</li>
+              <li data-i18n="p-law-f2">Modul penjadwalan konsultasi dan pertemuan klien</li>
+              <li data-i18n="p-law-f3">Manajemen studi kasus perkara dan riwayat konsultasi</li>
+            </ul>
+          </div>
+          <div class="pj-tech">
+            <span>PHP</span><span>CodeIgniter 4</span><span>jQuery</span><span>Bootstrap</span><span>MySQL</span>
+          </div>
+          <div class="pj-footer">
+            <span class="pj-badge-int" data-i18n="lbl-internal">Proyek Internal Enterprise</span>
+          </div>
+        </article>
+
+        <!-- 9. Job Tracking System -->
+        <article class="pj-card" data-category="web application">
+          <div>
+            <div class="pj-header">
+              <h3 class="pj-title">Job Tracking System</h3>
+              <div class="pj-meta-right">
+                <span class="pj-cat-badge">Productivity</span>
+                <span class="pj-year">2022</span>
+              </div>
+            </div>
+            <p class="pj-desc" data-i18n="p-jt-desc">Alat operasional internal untuk melacak progres pengerjaan proyek, penugasan tiket kerja tim, dan produktivitas karyawan.</p>
+            <ul class="pj-features">
+              <li data-i18n="p-jt-f1">Manajemen penugasan tugas kerja & monitoring status real-time</li>
+              <li data-i18n="p-jt-f2">Pencatatan waktu kerja (time-logging) pada setiap tugas</li>
+              <li data-i18n="p-jt-f3">Analitik produktivitas dan pemantauan beban kerja tim</li>
+            </ul>
+          </div>
+          <div class="pj-tech">
+            <span>PHP</span><span>CodeIgniter 4</span><span>Bootstrap 4</span><span>jQuery</span><span>MySQL</span>
+          </div>
+          <div class="pj-footer">
+            <span class="pj-badge-int" data-i18n="lbl-internal">Proyek Internal Enterprise</span>
+          </div>
+        </article>
+
+        <!-- 10. Job Board System -->
+        <article class="pj-card" data-category="web application">
+          <div>
+            <div class="pj-header">
+              <h3 class="pj-title">Job Board System</h3>
+              <div class="pj-meta-right">
+                <span class="pj-cat-badge">Recruitment</span>
+                <span class="pj-year">2022</span>
+              </div>
+            </div>
+            <p class="pj-desc" data-i18n="p-jb-desc">Platform papan lowongan kerja komprehensif yang menghubungkan perusahaan penyedia kerja dengan kandidat pelamar kerja.</p>
+            <ul class="pj-features">
+              <li data-i18n="p-jb-f1">Posting & manajemen lowongan kerja multi-perusahaan</li>
+              <li data-i18n="p-jb-f2">Sistem pelacakan pelamar (Applicant Tracking System)</li>
+              <li data-i18n="p-jb-f3">Filter pencocokan keahlian pelamar dan resume parsing</li>
+            </ul>
+          </div>
+          <div class="pj-tech">
+            <span>PHP</span><span>CodeIgniter 3</span><span>jQuery</span><span>MySQL</span>
+          </div>
+          <div class="pj-footer">
+            <span class="pj-badge-int">Open Source Repository</span>
+            <div class="pj-link"><a href="https://github.com/totoprayogo1916" target="_blank" rel="noopener">github.com/totoprayogo1916 &rarr;</a></div>
+          </div>
+        </article>
+
+        <!-- 11. Company Profile Dewandik Sleman -->
+        <article class="pj-card" data-category="web development">
+          <div>
+            <div class="pj-header">
+              <h3 class="pj-title">Dewan Pendidikan Sleman</h3>
+              <div class="pj-meta-right">
+                <span class="pj-cat-badge">Government Web</span>
+                <span class="pj-year">2022</span>
+              </div>
+            </div>
+            <p class="pj-desc" data-i18n="p-cpd-desc">Website profil instansi pemerintah untuk Dewan Pendidikan Kabupaten Sleman sebagai media publikasi informasi dan pengumuman.</p>
+            <ul class="pj-features">
+              <li data-i18n="p-cpd-f1">Sistem manajemen konten dinamis (CMS) artikel dan pengumuman</li>
+              <li data-i18n="p-cpd-f2">Publikasi laporan pendidikan dan agenda kegiatan daerah</li>
+              <li data-i18n="p-cpd-f3">Antarmuka publik responsif dan ramah perangkat seluler</li>
+            </ul>
+          </div>
+          <div class="pj-tech">
+            <span>PHP</span><span>CodeIgniter 3</span><span>Bootstrap</span><span>jQuery</span><span>MySQL</span>
+          </div>
+          <div class="pj-footer">
+            <span class="pj-badge-int">Government Portal</span>
+            <div class="pj-link"><a href="https://dewandik.slemankab.go.id" target="_blank" rel="noopener">dewandik.slemankab.go.id &rarr;</a></div>
+          </div>
+        </article>
+
+        <!-- 12. Contributing to openDK -->
+        <article class="pj-card" data-category="open source">
+          <div>
+            <div class="pj-header">
+              <h3 class="pj-title">Contributing to openDK</h3>
+              <div class="pj-meta-right">
+                <span class="pj-cat-badge">Open Source</span>
+                <span class="pj-year">2021</span>
+              </div>
+            </div>
+            <p class="pj-desc" data-i18n="p-odk-desc">Kontribusi kode dan optimasi fitur pada platform open-source openDK (Sistem Informasi Kecamatan Terbuka).</p>
+            <ul class="pj-features">
+              <li data-i18n="p-odk-f1">Penyempurnaan arsitektur modul dan bug fixes</li>
+              <li data-i18n="p-odk-f2">Optimasi performa query database pada modul kecamatan</li>
+              <li data-i18n="p-odk-f3">Kolaborasi aktif melalui pull request GitHub komunitas</li>
+            </ul>
+          </div>
+          <div class="pj-tech">
+            <span>PHP</span><span>Laravel</span><span>MySQL</span><span>Git</span>
+          </div>
+          <div class="pj-footer">
+            <span class="pj-badge-int">Open Source Contribution</span>
+            <div class="pj-link"><a href="https://github.com/openSID/openDK" target="_blank" rel="noopener">github.com/openSID/openDK &rarr;</a></div>
+          </div>
+        </article>
+
+        <!-- 13. Contributing to openSID -->
+        <article class="pj-card" data-category="open source">
+          <div>
+            <div class="pj-header">
+              <h3 class="pj-title">Contributing to openSID</h3>
+              <div class="pj-meta-right">
+                <span class="pj-cat-badge">Open Source</span>
+                <span class="pj-year">2021</span>
+              </div>
+            </div>
+            <p class="pj-desc" data-i18n="p-osid-desc">Kontribusi pengembangan fitur dan perbaikan bug pada platform open-source Sistem Informasi Desa (openSID).</p>
+            <ul class="pj-features">
+              <li data-i18n="p-osid-f1">Penyempurnaan fitur administrasi penduduk dan surat menyurat</li>
+              <li data-i18n="p-osid-f2">Perbaikan bug kueri dan optimalisasi waktu respons halaman</li>
+              <li data-i18n="p-osid-f3">Dukungan migrasi dan integrasi data kependudukan desa</li>
+            </ul>
+          </div>
+          <div class="pj-tech">
+            <span>PHP</span><span>CodeIgniter 3</span><span>MySQL</span><span>Git</span>
+          </div>
+          <div class="pj-footer">
+            <span class="pj-badge-int">Open Source Contribution</span>
+            <div class="pj-link"><a href="https://github.com/openSID/openSID" target="_blank" rel="noopener">github.com/openSID/openSID &rarr;</a></div>
+          </div>
+        </article>
+
+        <!-- 14. Contributing to CodeIgniter 4 -->
+        <article class="pj-card" data-category="open source">
+          <div>
+            <div class="pj-header">
+              <h3 class="pj-title">Contributing to CodeIgniter 4</h3>
+              <div class="pj-meta-right">
+                <span class="pj-cat-badge">Core Framework</span>
+                <span class="pj-year">2020</span>
+              </div>
+            </div>
+            <p class="pj-desc" data-i18n="p-ci4-desc">Kontribusi resmi pada repositori inti framework PHP CodeIgniter 4 melalui bug fixing dan peningkatan modul framework.</p>
+            <ul class="pj-features">
+              <li data-i18n="p-ci4-f1">Kontribusi bug fixing dan optimasi internal framework</li>
+              <li data-i18n="p-ci4-f2">Pembuatan unit testing otomatis (PHPUnit) untuk modul framework</li>
+              <li data-i18n="p-ci4-f3">Merged Pull Requests pada repositori resmi CodeIgniter 4</li>
+            </ul>
+          </div>
+          <div class="pj-tech">
+            <span>PHP</span><span>CodeIgniter 4</span><span>PHPUnit</span><span>Open Source</span>
+          </div>
+          <div class="pj-footer">
+            <span class="pj-badge-int">Framework Core PRs</span>
+            <div class="pj-link"><a href="https://github.com/codeigniter4/CodeIgniter4/pulls?page=1&q=is%3Apr+author%3Atotoprayogo1916+is%3Aclosed" target="_blank" rel="noopener">codeigniter4 pulls &rarr;</a></div>
+          </div>
+        </article>
+
+        <!-- 15. Rental System for baby equipment -->
+        <article class="pj-card" data-category="web development">
+          <div>
+            <div class="pj-header">
+              <h3 class="pj-title">Haidar Rental System</h3>
+              <div class="pj-meta-right">
+                <span class="pj-cat-badge">E-Commerce</span>
+                <span class="pj-year">2018</span>
+              </div>
+            </div>
+            <p class="pj-desc" data-i18n="p-rent-desc">Sistem peminjaman dan persewaan perlengkapan bayi dengan fitur katalog inventaris, reservasi jadwal sewa, dan konfirmasi pembayaran.</p>
+            <ul class="pj-features">
+              <li data-i18n="p-rent-f1">Katalog item perlengkapan bayi dan pelacakan ketersediaan stok</li>
+              <li data-i18n="p-rent-f2">Sistem reservasi tanggal sewa dan kalkulasi durasi biaya</li>
+              <li data-i18n="p-rent-f3">Manajemen akun pelanggan dan riwayat pengembalian barang</li>
+            </ul>
+          </div>
+          <div class="pj-tech">
+            <span>PHP</span><span>CodeIgniter 4</span><span>Bootstrap 4</span><span>jQuery</span><span>MySQL</span>
+          </div>
+          <div class="pj-footer">
+            <span class="pj-badge-int">Commercial Platform</span>
+            <div class="pj-link"><a href="https://haidarrentaljogja.com" target="_blank" rel="noopener">haidarrentaljogja.com &rarr;</a></div>
+          </div>
+        </article>
+
+        <!-- 16. Web Reseller System -->
+        <article class="pj-card" data-category="web application">
+          <div>
+            <div class="pj-header">
+              <h3 class="pj-title">Web Reseller System</h3>
+              <div class="pj-meta-right">
+                <span class="pj-cat-badge">Web App</span>
+                <span class="pj-year">2016</span>
+              </div>
+            </div>
+            <p class="pj-desc" data-i18n="p-res-desc">Platform distribusi produk untuk jaringan reseller dengan pemesanan produk grosir dan pembagian komisi terotomasi.</p>
+            <ul class="pj-features">
+              <li data-i18n="p-res-f1">Manajemen jaringan kemitraan reseller dan pemesanan produk</li>
+              <li data-i18n="p-res-f2">Kalkulasi komisi penjualan otomatis berdasarkan tier member</li>
+              <li data-i18n="p-res-f3">Katalog produk dan tracking status pengiriman pesanan</li>
+            </ul>
+          </div>
+          <div class="pj-tech">
+            <span>PHP</span><span>CodeIgniter 3</span><span>Materialize CSS</span><span>jQuery</span><span>MySQL</span>
+          </div>
+          <div class="pj-footer">
+            <span class="pj-badge-int">Commercial Web</span>
+            <div class="pj-link"><a href="https://bisnismahasiswa.in" target="_blank" rel="noopener">bisnismahasiswa.in &rarr;</a></div>
+          </div>
+        </article>
+
+        <!-- 17. Company Profile Crows Denim -->
+        <article class="pj-card" data-category="web development">
+          <div>
+            <div class="pj-header">
+              <h3 class="pj-title">Crows Denim Portal</h3>
+              <div class="pj-meta-right">
+                <span class="pj-cat-badge">Company Profile</span>
+                <span class="pj-year">2016</span>
+              </div>
+            </div>
+            <p class="pj-desc" data-i18n="p-crows-desc">Website profil perusahaan dan katalog fashion denim terkemuka untuk menampilkan portofolio produk dan informasi brand.</p>
+            <ul class="pj-features">
+              <li data-i18n="p-crows-f1">Katalog etalase produk fashion dengan galeri foto dinamis</li>
+              <li data-i18n="p-crows-f2">Manajemen konten artikel gaya busana dan berita promo brand</li>
+              <li data-i18n="p-crows-f3">Desain responsif dengan optimasi kecepatan dan SEO Google</li>
+            </ul>
+          </div>
+          <div class="pj-tech">
+            <span>WordPress</span><span>Bootstrap</span><span>jQuery</span><span>PHP</span>
+          </div>
+          <div class="pj-footer">
+            <span class="pj-badge-int">Brand Portal</span>
+            <div class="pj-link"><a href="https://crowsdenim.com" target="_blank" rel="noopener">crowsdenim.com &rarr;</a></div>
+          </div>
+        </article>
+
+        <!-- 18. Web POS -->
+        <article class="pj-card" data-category="web application">
+          <div>
+            <div class="pj-header">
+              <h3 class="pj-title">Web POS (Point of Sale)</h3>
+              <div class="pj-meta-right">
+                <span class="pj-cat-badge">Enterprise POS</span>
+                <span class="pj-year">2015</span>
+              </div>
+            </div>
+            <p class="pj-desc" data-i18n="p-pos-desc">Sistem kasir dan Point of Sale ritel berbasis web komprehensif untuk mengelola inventori, transaksi kasir, dan laporan laba rugi.</p>
+            <ul class="pj-features">
+              <li data-i18n="p-pos-f1">Pelacakan stok barang dan notifikasi inventori menipis real-time</li>
+              <li data-i18n="p-pos-f2">Pelaporan analitik penjualan harian, bulanan, dan laba kotor</li>
+              <li data-i18n="p-pos-f3">Hak akses bertingkat: kasir, supervisor toko, dan pemilik bisnis</li>
+            </ul>
+          </div>
+          <div class="pj-tech">
+            <span>PHP</span><span>CodeIgniter 4</span><span>Bootstrap 4</span><span>jQuery</span><span>MySQL</span>
+          </div>
+          <div class="pj-footer">
+            <span class="pj-badge-int">Commercial Platform</span>
+            <div class="pj-link"><a href="https://www.djuragan.com" target="_blank" rel="noopener">djuragan.com &rarr;</a></div>
+          </div>
+        </article>
+
+        <!-- 19. Attendance System -->
+        <article class="pj-card" data-category="web application">
+          <div>
+            <div class="pj-header">
+              <h3 class="pj-title">Attendance System</h3>
+              <div class="pj-meta-right">
+                <span class="pj-cat-badge">HR & Workforce</span>
+                <span class="pj-year">2014</span>
+              </div>
+            </div>
+            <p class="pj-desc" data-i18n="p-att-desc">Sistem presensi karyawan berbasis web dengan pencatatan jam kerja terverifikasi GPS geolokasi dan alur persetujuan cuti.</p>
+            <ul class="pj-features">
+              <li data-i18n="p-att-f1">Clock-in dan clock-out dengan validasi radius koordinat GPS</li>
+              <li data-i18n="p-att-f2">Alur pengajuan izin, sakit, dan cuti dengan notifikasi pimpinan</li>
+              <li data-i18n="p-att-f3">Generasi rekap laporan absensi otomatis untuk tim HRD & payroll</li>
+            </ul>
+          </div>
+          <div class="pj-tech">
+            <span>PHP</span><span>CodeIgniter 4</span><span>Bootstrap 4</span><span>jQuery</span><span>Geolocation</span>
+          </div>
+          <div class="pj-footer">
+            <span class="pj-badge-int">Enterprise HR Solution</span>
+            <div class="pj-link"><a href="https://presensi.djuragan.com" target="_blank" rel="noopener">presensi.djuragan.com &rarr;</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script>
+const dict = {
+  // Navigation
+  'back-site': { id: 'Kembali ke Website', en: 'Back to Website' },
+  'view-cv': { id: 'Lihat CV / Resume', en: 'View CV / Resume' },
+  'dl-pdf': { id: 'Download PDF', en: 'Download PDF' },
+  'doc-title': { id: 'Portofolio Proyek & Studi Kasus Rekayasa Perangkat Lunak', en: 'Project Portfolio & Software Engineering Showcase' },
+  
+  // Overview
+  'overview-txt': {
+    id: 'Koleksi portofolio rekayasa perangkat lunak terpilih oleh Toto Prayogo. Berisi 19 proyek komprehensif dari periode 2014 hingga 2026, mencakup pengembangan sistem backend berkinerja tinggi, API gateway & middleware perbankan, aplikasi fintech & e-commerce, serta kontribusi aktif framework open-source.',
+    en: 'Curated software engineering portfolio by Toto Prayogo. Showcasing 19 comprehensive production systems from 2014 to 2026, spanning high-performance backend architecture, banking code middleware, fintech & e-commerce applications, and active open-source framework contributions.'
+  },
+  'stat-pjs': { id: 'Proyek Terverifikasi', en: 'Verified Projects' },
+  'stat-yrs': { id: 'Tahun Pengalaman', en: 'Years Experience' },
+  'stat-fw': { id: 'Framework Utama', en: 'Core Frameworks' },
+  'stat-prod': { id: 'Production Ready', en: 'Production Ready' },
+  
+  // Filters
+  'filter-all': { id: 'Semua Proyek (19)', en: 'All Projects (19)' },
+  'filter-dev': { id: 'Backend & Web API', en: 'Backend & Web API' },
+  'filter-app': { id: 'Aplikasi Web', en: 'Web Applications' },
+  'filter-oss': { id: 'Open Source', en: 'Open Source' },
+  'sec-catalog': { id: 'Katalog Proyek Rekayasa Perangkat Lunak', en: 'Software Engineering Project Catalog' },
+  'lbl-internal': { id: 'Proyek Internal Enterprise', en: 'Internal Enterprise Project' },
+
+  // Project Descriptions & Features
+  'p-bank-desc': {
+    id: 'Layanan middleware pemetaan & normalisasi format kode bank internal ke format payment gateway mitra (OneBrick & OY!).',
+    en: 'Middleware service normalizing and mapping internal base bank codes to partner payment gateway formats (OneBrick & OY!).'
+  },
+  'p-bank-f1': { id: 'Normalisasi dan pemetaan format kode bank multi-vendor', en: 'Multi-vendor bank code normalization and mapping' },
+  'p-bank-f2': { id: 'Konversi format kode bank payment gateway OneBrick & OY!', en: 'OneBrick and OY! payment gateway format conversions' },
+  'p-bank-f3': { id: 'Endpoint validasi dan pencarian instan berkecepatan tinggi', en: 'High-speed lookup and validation API endpoints' },
+
+  'p-aff-desc': {
+    id: 'Mesin inti komisi afiliasi terpusat dengan kalkulasi berjenjang (multi-tier), tracking referral, dan pelaporan payout otomatis.',
+    en: 'Centralized core affiliate platform with multi-tier commission calculation engine, referral link tracking, and automated payout reports.'
+  },
+  'p-aff-f1': { id: 'Mesin kalkulasi komisi otomatis berbasis multi-tier rules', en: 'Automated multi-tier commission calculation engine' },
+  'p-aff-f2': { id: 'Generasi dan pelacakan link referral terenkripsi', en: 'Encrypted referral link generation and tracking' },
+  'p-aff-f3': { id: 'Sistem payout massal dan pencatatan audit transaksi', en: 'Batch payout processing and transaction audit logging' },
+
+  'p-slim-desc': {
+    id: 'Template starter open-source untuk membangun arsitektur REST API & microservices berkecepatan tinggi menggunakan Slim PHP.',
+    en: 'Open-source starter template for building high-speed RESTful APIs and microservices using the Slim PHP framework.'
+  },
+  'p-slim-f1': { id: 'Struktur arsitektur microservices ringan dan terstandarisasi', en: 'Lightweight standardized microservice architecture' },
+  'p-slim-f2': { id: 'Routing, middleware autentikasi, dan dependency container', en: 'Pre-configured routing, auth middleware, and DI container' },
+  'p-slim-f3': { id: 'Integrasi migrasi database dan templating engine', en: 'Database migration integration and templating engine support' },
+
+  'p-todo-desc': {
+    id: 'Sistem manajemen tugas serverless berbasis konsep markdown, ringan, cepat, dan efisien tanpa dependensi backend.',
+    en: 'Serverless markdown-based task management system, lightweight, ultra-fast, and efficient without backend overhead.'
+  },
+  'p-todo-f1': { id: 'Arsitektur serverless client-side berkinerja instan', en: 'Instant-speed client-side serverless architecture' },
+  'p-todo-f2': { id: 'Manajemen tugas terstruktur dengan sintaks markdown', en: 'Structured task management using markdown syntax' },
+  'p-todo-f3': { id: 'Antarmuka minimalis, responsif, dan ramah pengguna', en: 'Minimalist, responsive, and distraction-free user interface' },
+
+  'p-cash-desc': {
+    id: 'Layanan API backend untuk platform reward & cashback, menangani otentikasi user, pemrosesan transaksi real-time, dan manajemen saldo.',
+    en: 'Backend API service for cashback & rewards platform, handling user authentication, real-time transaction processing, and wallet balance.'
+  },
+  'p-cash-f1': { id: 'Autentikasi & otorisasi aman berbasis JWT (JSON Web Token)', en: 'Secure JWT (JSON Web Token) authentication & authorization' },
+  'p-cash-f2': { id: 'Pemrosesan transaksi saldo & pencatatan mutasi dompet digital', en: 'Real-time balance transaction processing and digital wallet ledger' },
+  'p-cash-f3': { id: 'Standarisasi REST API, error handling komprehensif, dan logging', en: 'Standardized REST APIs, comprehensive error handling, and audit logging' },
+
+  'p-mlm-desc': {
+    id: 'Aplikasi web multi-level marketing untuk manajemen jaringan downline, kalkulasi bonus otomatis, dan pelaporan penjualan.',
+    en: 'Multi-level marketing enterprise platform for downline genealogy network management, bonus calculation, and sales reports.'
+  },
+  'p-mlm-f1': { id: 'Visualisasi struktur pohon genealogi jaringan downline', en: 'Interactive downline genealogy tree visualization' },
+  'p-mlm-f2': { id: 'Mesin kalkulasi bonus pasangan, sponsor, dan reward', en: 'Automated bonus calculation engine (pairing, sponsor, rewards)' },
+  'p-mlm-f3': { id: 'Dashboard komprehensif untuk member dan tim administrator', en: 'Comprehensive dashboards for members and system administrators' },
+
+  'p-prak-desc': {
+    id: 'Aplikasi penunjang program Prakerja untuk pemantauan progres pelatihan, ujian evaluasi, dan penerbitan sertifikat digital.',
+    en: 'Application assisting the Indonesian Prakerja training program for tracking course progression, evaluations, and digital certificates.'
+  },
+  'p-prak-f1': { id: 'Tracking progres modul pelatihan dan kehadiran peserta', en: 'Course module progression and participant attendance tracking' },
+  'p-prak-f2': { id: 'Generasi sertifikat kelulusan digital otomatis', en: 'Automated digital completion certificate generation' },
+  'p-prak-f3': { id: 'Dashboard analitik kemajuan belajar peserta', en: 'User learning progression analytics dashboard' },
+
+  'p-law-desc': {
+    id: 'Sistem rujukan advokat untuk menghubungkan klien dengan perwakilan hukum berdasarkan spesialisasi perkara dan domisili.',
+    en: 'Legal attorney referral system connecting clients with legal representation based on case category and jurisdiction.'
+  },
+  'p-law-f1': { id: 'Direktori pencarian advokat berdasarkan spesialisasi & wilayah', en: 'Attorney directory with specialty and location filtering' },
+  'p-law-f2': { id: 'Modul penjadwalan konsultasi dan pertemuan klien', en: 'Client appointment booking and scheduling module' },
+  'p-law-f3': { id: 'Manajemen studi kasus perkara dan riwayat konsultasi', en: 'Case file management and consultation history tracking' },
+
+  'p-jt-desc': {
+    id: 'Alat operasional internal untuk melacak progres pengerjaan proyek, penugasan tiket kerja tim, dan produktivitas karyawan.',
+    en: 'Internal workflow management tool for tracking job progress, team assignments, and operational productivity.'
+  },
+  'p-jt-f1': { id: 'Manajemen penugasan tugas kerja & monitoring status real-time', en: 'Task assignment workflows and real-time status tracking' },
+  'p-jt-f2': { id: 'Pencatatan waktu kerja (time-logging) pada setiap tugas', en: 'Time-logging and task duration estimation' },
+  'p-jt-f3': { id: 'Analitik produktivitas dan pemantauan beban kerja tim', en: 'Team workload analytics and productivity monitoring' },
+
+  'p-jb-desc': {
+    id: 'Platform papan lowongan kerja komprehensif yang menghubungkan perusahaan penyedia kerja dengan kandidat pelamar kerja.',
+    en: 'Comprehensive job board platform connecting hiring employers with prospective job candidates.'
+  },
+  'p-jb-f1': { id: 'Posting & manajemen lowongan kerja multi-perusahaan', en: 'Multi-company job vacancy posting and candidate portals' },
+  'p-jb-f2': { id: 'Sistem pelacakan pelamar (Applicant Tracking System)', en: 'Applicant Tracking System (ATS) workflows' },
+  'p-jb-f3': { id: 'Filter pencocokan keahlian pelamar dan resume parsing', en: 'Candidate skill matching and resume parsing filter' },
+
+  'p-cpd-desc': {
+    id: 'Website profil instansi pemerintah untuk Dewan Pendidikan Kabupaten Sleman sebagai media publikasi informasi dan pengumuman.',
+    en: 'Government institution profile website for Sleman Regency Education Board for news publication and public announcements.'
+  },
+  'p-cpd-f1': { id: 'Sistem manajemen konten dinamis (CMS) artikel dan pengumuman', en: 'Dynamic Content Management System (CMS) for news & notices' },
+  'p-cpd-f2': { id: 'Publikasi laporan pendidikan dan agenda kegiatan daerah', en: 'Regional education reporting and public agenda publication' },
+  'p-cpd-f3': { id: 'Antarmuka publik responsif dan ramah perangkat seluler', en: 'Fully responsive, mobile-first public portal interface' },
+
+  'p-odk-desc': {
+    id: 'Kontribusi kode dan optimasi fitur pada platform open-source openDK (Sistem Informasi Kecamatan Terbuka).',
+    en: 'Code contributions and feature optimizations for openDK (Open District Information System platform).'
+  },
+  'p-odk-f1': { id: 'Penyempurnaan arsitektur modul dan bug fixes', en: 'Architecture module enhancements and bug fixes' },
+  'p-odk-f2': { id: 'Optimasi performa query database pada modul kecamatan', en: 'Database query optimization for district modules' },
+  'p-odk-f3': { id: 'Kolaborasi aktif melalui pull request GitHub komunitas', en: 'Active collaboration via community GitHub pull requests' },
+
+  'p-osid-desc': {
+    id: 'Kontribusi pengembangan fitur dan perbaikan bug pada platform open-source Sistem Informasi Desa (openSID).',
+    en: 'Feature development and bug fixes for openSID (Open Village Governance & Information System).'
+  },
+  'p-osid-f1': { id: 'Penyempurnaan fitur administrasi penduduk dan surat menyurat', en: 'Resident administration and official village letter issuance modules' },
+  'p-osid-f2': { id: 'Perbaikan bug kueri dan optimalisasi waktu respons halaman', en: 'Query bug fixes and page response time optimization' },
+  'p-osid-f3': { id: 'Dukungan migrasi dan integrasi data kependudukan desa', en: 'Village population data migration and integration support' },
+
+  'p-ci4-desc': {
+    id: 'Kontribusi resmi pada repositori inti framework PHP CodeIgniter 4 melalui bug fixing dan peningkatan modul framework.',
+    en: 'Official core framework contributions to CodeIgniter 4 through bug fixing, PRs, and framework enhancements.'
+  },
+  'p-ci4-f1': { id: 'Kontribusi bug fixing dan optimasi internal framework', en: 'Core bug fixing and internal framework optimizations' },
+  'p-ci4-f2': { id: 'Pembuatan unit testing otomatis (PHPUnit) untuk modul framework', en: 'Automated unit test suites (PHPUnit) for framework components' },
+  'p-ci4-f3': { id: 'Merged Pull Requests pada repositori resmi CodeIgniter 4', en: 'Merged Pull Requests on the official CodeIgniter 4 repository' },
+
+  'p-rent-desc': {
+    id: 'Sistem peminjaman dan persewaan perlengkapan bayi dengan fitur katalog inventaris, reservasi jadwal sewa, dan konfirmasi pembayaran.',
+    en: 'Baby equipment rental system with inventory availability tracking, booking reservations, and payment confirmation.'
+  },
+  'p-rent-f1': { id: 'Katalog item perlengkapan bayi dan pelacakan ketersediaan stok', en: 'Baby gear item catalog and real-time availability tracking' },
+  'p-rent-f2': { id: 'Sistem reservasi tanggal sewa dan kalkulasi durasi biaya', en: 'Rental schedule reservation and automated cost duration calculation' },
+  'p-rent-f3': { id: 'Manajemen akun pelanggan dan riwayat pengembalian barang', en: 'Customer accounts and equipment return history management' },
+
+  'p-res-desc': {
+    id: 'Platform distribusi produk untuk jaringan reseller dengan pemesanan produk grosir dan pembagian komisi terotomasi.',
+    en: 'Product distribution and reseller management platform with wholesale ordering and automated commission payouts.'
+  },
+  'p-res-f1': { id: 'Manajemen jaringan kemitraan reseller dan pemesanan produk', en: 'Reseller partnership network and bulk product ordering' },
+  'p-res-f2': { id: 'Kalkulasi komisi penjualan otomatis berdasarkan tier member', en: 'Automated commission calculation based on member tiers' },
+  'p-res-f3': { id: 'Katalog produk dan tracking status pengiriman pesanan', en: 'Product catalog and order shipment status tracking' },
+
+  'p-crows-desc': {
+    id: 'Website profil perusahaan dan katalog fashion denim terkemuka untuk menampilkan portofolio produk dan informasi brand.',
+    en: 'Corporate showcase website and product catalog for a fashion denim brand, featuring lookbooks and brand profile.'
+  },
+  'p-crows-f1': { id: 'Katalog etalase produk fashion dengan galeri foto dinamis', en: 'Fashion product showcase with dynamic lookbook galleries' },
+  'p-crows-f2': { id: 'Manajemen konten artikel gaya busana dan berita promo brand', en: 'Content management for style articles and seasonal promotions' },
+  'p-crows-f3': { id: 'Desain responsif dengan optimasi kecepatan dan SEO Google', en: 'Responsive layout optimized for page speed and search rankings' },
+
+  'p-pos-desc': {
+    id: 'Sistem kasir dan Point of Sale ritel berbasis web komprehensif untuk mengelola inventori, transaksi kasir, dan laporan laba rugi.',
+    en: 'Comprehensive web-based retail Point of Sale system for managing inventory, point-of-sale transactions, and profit reports.'
+  },
+  'p-pos-f1': { id: 'Pelacakan stok barang dan notifikasi inventori menipis real-time', en: 'Real-time inventory tracking and low-stock alerts' },
+  'p-pos-f2': { id: 'Pelaporan analitik penjualan harian, bulanan, dan laba kotor', en: 'Sales reporting, daily revenue analytics, and gross profit tracking' },
+  'p-pos-f3': { id: 'Hak akses bertingkat: kasir, supervisor toko, dan pemilik bisnis', en: 'Multi-tiered role permissions: cashier, store manager, and business owner' },
+
+  'p-att-desc': {
+    id: 'Sistem presensi karyawan berbasis web dengan pencatatan jam kerja terverifikasi GPS geolokasi dan alur persetujuan cuti.',
+    en: 'Employee attendance system with geolocation-verified clock in/out, leave requests, and automated attendance reporting.'
+  },
+  'p-att-f1': { id: 'Clock-in dan clock-out dengan validasi radius koordinat GPS', en: 'Clock-in and clock-out with GPS geolocation radius verification' },
+  'p-att-f2': { id: 'Alur pengajuan izin, sakit, dan cuti dengan notifikasi pimpinan', en: 'Leave request workflows with manager approval notifications' },
+  'p-att-f3': { id: 'Generasi rekap laporan absensi otomatis untuk tim HRD & payroll', en: 'Automated attendance recapitulation reports for HR and payroll' }
+};
+
+let currentLang = localStorage.getItem('portfolio-lang') || 'id';
+let fontScale = parseFloat(localStorage.getItem('portfolio-font-scale')) || 1.0;
+
+function applyFontScale(scale) {
+  scale = Math.round(scale * 100) / 100;
+  if (scale < 0.85) scale = 0.85;
+  if (scale > 1.30) scale = 1.30;
+  
+  fontScale = scale;
+  document.documentElement.style.setProperty('--font-scale', scale);
+  const label = document.getElementById('font-size-val');
+  if (label) {
+    label.textContent = Math.round(scale * 100) + '%';
+  }
+  localStorage.setItem('portfolio-font-scale', scale);
+}
+
+function adjustFontSize(delta) {
+  applyFontScale(fontScale + delta);
+}
+
+function resetFontSize() {
+  applyFontScale(1.0);
+}
+
+function applyLang(lang) {
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.dataset.i18n;
+    if (dict[key] && dict[key][lang]) {
+      el.textContent = dict[key][lang];
+    }
+  });
+
+  const langBtn = document.getElementById('lang-btn');
+  if (langBtn) {
+    langBtn.textContent = lang === 'id' ? 'EN' : 'ID';
+    langBtn.title = lang === 'id' ? 'Switch to English' : 'Beralih ke Bahasa Indonesia';
+  }
+
+  document.documentElement.lang = lang;
+  document.title = lang === 'id' ? 'Toto Prayogo - Portofolio Proyek' : 'Toto Prayogo - Project Portfolio';
+  currentLang = lang;
+  localStorage.setItem('portfolio-lang', lang);
+}
+
+function toggleLang() {
+  applyLang(currentLang === 'id' ? 'en' : 'id');
+}
+
+function filterProjects(cat, btn) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+
+  const cards = document.querySelectorAll('.pj-card');
+  cards.forEach(card => {
+    if (cat === 'all' || card.dataset.category === cat) {
+      card.style.display = 'flex';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+}
+
+// Initialize on page load
+applyFontScale(fontScale);
+applyLang(currentLang);
+</script>
+</body>
+</html>

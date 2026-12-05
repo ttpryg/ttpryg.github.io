@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{D as e,T as t,h as n,t as r,v as i,x as a}from"#entry";import{l as o,t as s}from"./CjRaGOTh.js";var c={},l={class:`min-h-screen bg-gray-50 dark:bg-slate-900 text-slate-800 dark:text-slate-300 font-sans selection:bg-blue-600 selection:text-white transition-colors duration-300`},u={class:`max-w-6xl mx-auto px-6 lg:px-8`},d={class:`py-12`};function f(r,c){return t(),i(`div`,l,[n(`div`,u,[a(o),n(`main`,d,[e(r.$slots,`default`)]),a(s)])])}var p=r(c,[[`render`,f]]);export{p as default};
